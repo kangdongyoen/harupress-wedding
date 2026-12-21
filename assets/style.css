@@ -148,7 +148,9 @@ section{scroll-margin-top:74px}
 .ratio{position:relative;background:#0A141F}
 .ratio iframe,.ratio video,.ratio img{display:block;width:100%;height:100%;border:0;object-fit:cover}
 .ratio-16x9{aspect-ratio:16/9}
-.ratio-9x16{aspect-ratio:9/16;max-width:360px;margin:0 auto}
+.ratio-9x16{aspect-ratio:9/16;display:flex;justify-content:center;overflow:hidden;background:radial-gradient(120% 80% at 50% 22%,#1B3249 0%,#0A141F 72%)}
+.ratio-9x16 iframe{width:auto;height:100%;aspect-ratio:9/16;max-width:100%}
+.ratio-9x16 video{width:100%;height:100%;max-width:405px;object-fit:cover}
 .sample-9x16-wrap{display:grid;grid-template-columns:1fr;gap:0}
 @media(min-width:560px){.sample-9x16-wrap{grid-template-columns:240px 1fr;align-items:stretch}}
 .sample-9x16-wrap .ratio{max-width:none;height:100%}
@@ -165,11 +167,11 @@ section{scroll-margin-top:74px}
 .preview-figure figcaption strong{color:var(--ink)}
 
 /* ---------- before / after slider ---------- */
-.ba-cols{columns:1;column-gap:20px}
-@media(min-width:640px){.ba-cols{columns:2}}
-@media(min-width:1000px){.ba-cols{columns:3}}
+.ba-grid{display:grid;gap:20px;grid-template-columns:1fr;align-items:start}
+@media(min-width:640px){.ba-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.ba-grid{grid-template-columns:repeat(3,1fr)}}
 .ba{
-  break-inside:avoid;-webkit-column-break-inside:avoid;margin:0 0 20px;
+  margin:0;
   background:var(--paper);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;
   box-shadow:0 8px 24px rgba(13,27,42,.05);
 }
@@ -264,7 +266,7 @@ section{scroll-margin-top:74px}
 .policy-card p{margin-top:4px;font-size:13px;color:var(--muted);line-height:1.7}
 
 /* ---------- process ---------- */
-.steps{display:grid;gap:14px;counter-reset:step}
+.steps{display:grid;gap:14px;counter-reset:step;list-style:none;margin:0;padding:0}
 @media(min-width:760px){.steps{grid-template-columns:repeat(5,1fr)}}
 .step{
   background:rgba(255,255,255,.04);border:1px solid var(--dark-line);border-radius:14px;padding:18px 16px;
