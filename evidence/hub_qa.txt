@@ -1,0 +1,57 @@
+HARU PRESS WEDDING 샘플 허브 QA 기록 (2026-12-21)
+
+■ 공개 URL
+https://kangdongyoen.github.io/harupress-wedding/
+
+■ 저장소
+- repo: kangdongyoen/harupress-wedding (public)
+- Pages: main / (root), HTTPS, .nojekyll 포함
+- 커밋: 46e5d77 → b73f920 → 819bda5 → 8f35ad9 (이후 QA 기록 커밋)
+
+■ HTTP 확인
+- GET https://kangdongyoen.github.io/harupress-wedding/ → 200 (HTML 약 41 KB)
+- GET assets/video/reel01_parents_1080x1920.mp4 (Range 0-1023) → 206
+- index.html 내 로컬 src/poster 전부 200
+- 외부 링크: Gumroad Standard/All-in-One 200 ($29 / $49 확인), itch.io Standard/All-in-One 200,
+  YouTube 대표 샘플 m4NkPWmLKR4 oEmbed 200, 영문 쇼츠 BEh1FL7UPWE oEmbed 200,
+  harupress-archive 200
+- 참고: 반복 curl 중 youtu.be 1건·itch.io 1건은 429(속도 제한)가 나왔고, 단건 재확인과 oEmbed/브라우저
+  로드에서는 정상 200이었다.
+
+■ 브라우저 검수 (Chromium, 데스크톱 1440x900 · 모바일 390x844)
+- 콘솔 에러 0건, 실패 요청(4xx 이상) 0건, 깨진 이미지 0건
+- hero 비디오: readyState 4, duration 22.656, 1080x1920, src 정상
+- Before → After 슬라이더: range 입력 시 --pos 변경 및 clip-path 반영 확인 (0% → inset(0 100% 0 0))
+- FAQ 아코디언 열림·닫힘 확인
+- 스크린샷: evidence/desktop_hero.png, desktop_samples.png, desktop_samples2.png,
+  desktop_ba.png, desktop_ba2.png, mobile_hero.png, mobile_samples.png, mobile_ba.png,
+  mobile_pricing.png, mobile_process.png
+- 브라우저 단독 캡처: browser/hub_desktop_hero-2026-12-21-231739.png 등 (48시간 후 정리됨)
+
+■ 페이지 포함 내용 체크
+[O] 브랜드 헤더 + 훅 "직접 찍은 사진 그대로, AI가 영화처럼 살려드립니다"
+[O] 샘플 영상 3종: 국문 v3.4 16:9 유튜브 임베드·링크, 영문 쇼츠 9:16 임베드·링크,
+    부모님 감사·성장 영상 릴스 1탄 로컬 MP4 + 미리보기 시안 이미지, AI 웨딩 스냅 시안 이미지
+[O] Before → After 6컷 비교 갤러리: v3.4 프레임 5컷 + 웨딩 스냅 시안 1컷, 드래그 슬라이더
+[O] 3종 상품 가격표
+    1순위 AI 부모님 감사·성장 영상: 89,000 / 149,000 / 259,000원, 4일·6일·9일, 수정 1·2·3회
+    2순위 AI 웨딩 스냅: 39,000 / 99,000 / 179,000원, 3일·5일·7일
+    3순위 웰컴보드·좌석배치: 템플릿 14,900원 / 49,000 / 99,000 / 169,000원, 2·4·6일
+    공통: 급행 48시간 +30,000원, 추가 수정 +20,000원/회, "제작자 실수 무제한 수정", 부가세 포함
+[O] "하지 않는 것" 6항 + "가상 예시 고지" 5항
+[O] FAQ 9문항 (사진 장수, 얼굴 유지, 사진 품질, 급행, 수정, 주문·결제, DIY, 개인정보, 웰컴보드 인쇄)
+[O] 하단 셀프 제작 키트: Gumroad Standard $29 / All-in-One $49, itch.io Standard $29 / All-in-One $49,
+    크몽 #946410 "승인 후 연결" 표시
+[O] 모든 산출물에 엠 대시·엔 대시·박스 드로잉 가로줄 0건, 타 브랜드명·개인정보 0건
+
+■ 릴스 1탄 최종 파일
+- assets/reel01/HARUPRESS_wedding_reel01_parents_1080x1920.mp4 (사본: assets/video/reel01_parents_1080x1920.mp4)
+- 1080x1920, 24fps, 22.656초, H.264 High@4.2 yuv420p, 비디오 4.76 Mbps (2-pass slow, ABR 5M, min 4M, max 6M)
+- AAC 128 kbps 48 kHz 스테레오, 파일 13,841,552 B (25 MiB 이하)
+- 라우드니스 -12.7 LUFS, True Peak -1.0 dBTP
+- 프레임 육안 검수: evidence/reel01_final_frames/final_*.jpg (b1~b4 before/after, end),
+  전환 확인 assets/reel01/qa/flash_check.jpg
+- 검수 중 수정 1건: 첫 렌더에서 그림자 오버레이가 사진 카드 위를 덮어 밝기가 51.8로 떨어지던 문제를
+  카드 영역 알파 0 처리로 고침 (수정 후 카드 평균 밝기 124.1, 원본 123.9와 일치).
+- 엔드카드 하단에 "하루프레스 웨딩 스튜디오 · @harupress.wedding"과
+  "AI 생성 영상 · 가상 인물 예시로 제작한 샘플입니다"를 추가해 재렌더.
