@@ -1,3 +1,7 @@
 assets/reel01/
 assets/_*.png
 *.mp4.tmp
+
+# reverse-engineering raw media (local only)
+research/reels_20261221/vids/
+research/reels_20261221/analysis/
