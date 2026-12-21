@@ -110,7 +110,7 @@ ul{margin:0;padding:0;list-style:none}
   font-size:12.5px;color:#E7DDC8;border:1px solid var(--dark-line);border-radius:999px;padding:6px 12px;
   background:rgba(255,255,255,.03);
 }
-.hero-phone{display:flex;justify-content:center}
+.hero-phone{display:flex;flex-direction:column;align-items:center;justify-content:center}
 .phone{
   position:relative;width:min(320px,78vw);border-radius:34px;padding:10px;
   background:linear-gradient(160deg,#2A3D52,#0A1520);
