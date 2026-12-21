@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="HARU PRESS Wedding">
+  <rect width="64" height="64" rx="14" fill="#0D1B2A"/>
+  <rect x="1" y="1" width="62" height="62" rx="13" fill="none" stroke="#C49A2C" stroke-width="2"/>
+  <circle cx="32" cy="27" r="9" fill="none" stroke="#E7CE93" stroke-width="2.4"/>
+  <circle cx="32" cy="27" r="3.2" fill="#C49A2C"/>
+  <path d="M18 47c4-6 9-9 14-9s10 3 14 9" fill="none" stroke="#FAFAF7" stroke-width="2.4" stroke-linecap="round"/>
+</svg>
