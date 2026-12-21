@@ -58,7 +58,7 @@ https://kangdongyoen.github.io/harupress-wedding/
 
 ■ 2026-12-22 릴스 1탄 v2 재렌더 (역설계 반영, top_reels_reverse_engineering.md)
 - 파일: assets/reel01/HARUPRESS_wedding_reel01_parents_1080x1920.mp4 (배포 사본 assets/video/reel01_parents_1080x1920.mp4)
-- 1080x1920, 24fps, 19.125초, H.264 High@4.2 yuv420p, 비디오 5.03 Mbps (2-pass slow, b:v 5M minrate 4M maxrate 6M), AAC 128k 48kHz 스테레오, 12,027,116 B (25 MiB 이하)
+- 1080x1920, 24fps, 19.125초, H.264 High@4.2 yuv420p, 비디오 5.04 Mbps (2-pass slow, b:v 5M minrate 4M maxrate 6M), AAC 128k 48kHz 스테레오, 12,041,362 B (25 MiB 이하)
 - 라우드니스 -14.0 LUFS, True Peak -4.5 dBTP (our_story_score.mp3 16.093초 구간 + numpy 합성 SFX: 셔터·썸프·3음 벨·리버스 라이저)
 - 변경: 첫 프레임부터 헤드라인 2줄·캡션 1줄 완성(브랜드·부제 제거), 0.917초 플래시-음악 어택(17.01초) 정렬, 모션 중간 펀치인 컷 4회, 모든 글자 안전 영역(y 232~1566), 엔드카드 6초→3초·가격표/버튼/4컷 썸네일 제거(오늘의 부모님 풀블리드 + 키워드 한 줄)
 - 검수: evidence/reel01_final_frames/ 21장 육안 확인, 금지 문자 0건, 프레임 밝기 52.7~73.9(암전 0), 자막 겹침 0

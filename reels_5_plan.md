@@ -37,7 +37,7 @@
 ## 1. 1탄 · 부모님도 한때는 스무 살이었습니다 (v2 재렌더 완료)
 
 - 파일: `assets/reel01/HARUPRESS_wedding_reel01_parents_1080x1920.mp4` (허브 배포본 `assets/video/reel01_parents_1080x1920.mp4`, 포스터 `assets/video/reel01_poster.jpg`)
-- 스펙: 1080×1920, 24fps, **19.125초**, H.264 High@4.2 yuv420p, **5.03 Mbps** (2-pass slow, b:v 5M·minrate 4M·maxrate 6M), AAC 128k 48kHz 스테레오, **12,027,116 B (25 MiB 이하)**, **-14.0 LUFS · True Peak -4.5 dBTP**
+- 스펙: 1080×1920, 24fps, **19.125초**, H.264 High@4.2 yuv420p, **5.04 Mbps** (2-pass slow, b:v 5M·minrate 4M·maxrate 6M), AAC 128k 48kHz 스테레오, **12,041,362 B (25 MiB 이하)**, **-14.0 LUFS · True Peak -4.5 dBTP**
 - 음원: `our_story_score.mp3` **16.093초부터 19.125초 구간(소스 35.218초까지)**, 페이드인 0.12초 · 페이드아웃 2.4초(qsin). 첫 강한 어택(소스 17.01초) = 영상 0.917초(첫 플래시).
 - SFX: 플래시 4곳(0.917·4.833·8.833·12.833초)에 셔터 클릭 + 72Hz 썸프 + 0.04초 뒤 3음 벨(1046·1318·1568Hz) + 0.36초 리버스 라이저, 엔드카드 진입(16.125초)에 벨 1회. (ffmpeg·numpy 합성, 외부 음원 0건)
 - 소스: `assets/reel01/src/p1_young_mother.png`, `p2_young_father.png`, `p3_parents_wedding.png`, `p8_recent_parents.png` + AI 모션 클립 4종(`assets/reel01/clips/c1_mother.mp4`, `c2_father.mp4`, `c3_wedding.mp4`, `c4_recent.mp4`)
@@ -137,7 +137,7 @@ AI 부모님 감사·성장 영상
 - 확인: 0프레임 헤드라인·캡션 완성 / 1.5초 모션 / 플래시 3프레임 정상 / 펀치인 프레임 자막·테두리 겹침 0 / 엔드카드 브랜드 자간 정상(자간 그림자 이중 렌더 결함 1건 발견·수정 후 재렌더) / 글자 겹침 0
 - 금지 문자(엠 대시·엔 대시·박스 드로잉) 0건, 브랜드 분리(다른 브랜드명·개인정보) 0건
 - 프레임 밝기 38샘플: 최소 52.7 · 최대 73.9 · 중간 71.1, 완전 암전 0
-- 파일 12.03 MB (25 MiB 이하), 비디오 5.03 Mbps (4~6 Mbps), 2-pass slow, 19.125초
+- 파일 12.03 MB (25 MiB 이하), 비디오 5.04 Mbps (4~6 Mbps), 2-pass slow, 19.125초
 - 허브: `assets/video/reel01_parents_1080x1920.mp4`, `assets/video/reel01_poster.jpg` 교체, `index.html` "(19초)"로 수정, GitHub Pages push
 - 남은 일: @harupress.wedding 계정 개설·게시(또는 기존 채널 게시 정책 확정).
 
