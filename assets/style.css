@@ -79,9 +79,9 @@ ul{margin:0;padding:0;list-style:none}
     var(--navy);
   color:var(--cream);
 }
-.hero-inner{display:grid;gap:30px;padding:44px 0 52px;align-items:center}
+.hero-inner{display:grid;gap:30px;padding:44px 20px 52px;align-items:center}
 @media(min-width:920px){
-  .hero-inner{grid-template-columns:1.12fr .88fr;gap:44px;padding:70px 0 78px}
+  .hero-inner{grid-template-columns:1.12fr .88fr;gap:44px;padding:70px 20px 78px}
 }
 .eyebrow{
   font-family:var(--serif);font-size:12.5px;letter-spacing:.24em;color:var(--brass-soft);
