@@ -265,6 +265,15 @@ section{scroll-margin-top:74px}
 .policy-card h4{font-size:14.5px;letter-spacing:-.01em}
 .policy-card p{margin-top:4px;font-size:13px;color:var(--muted);line-height:1.7}
 
+/* ---------- product figure + kmong CTA ---------- */
+.product-figure{margin:0;background:#F4EFE5;border-bottom:1px solid var(--line-2)}
+.product-figure img{display:block;width:100%;height:auto}
+.product-figure figcaption{padding:10px 22px 12px;font-size:12.5px;color:var(--muted);border-top:1px solid var(--line-2)}
+.product-cta{padding:14px 22px 16px;border-top:1px solid var(--line-2);background:#FBF9F3}
+.btn-kmong{background:var(--navy);color:#FBF8F0;border:1px solid var(--navy);font-size:14px;padding:11px 18px}
+.btn-kmong:hover{background:var(--navy-3)}
+.faq .inline{color:#8A6508;font-weight:700;text-decoration:none;border-bottom:1px solid rgba(196,154,44,.4)}
+
 /* ---------- process ---------- */
 .steps{display:grid;gap:14px;counter-reset:step;list-style:none;margin:0;padding:0}
 @media(min-width:760px){.steps{grid-template-columns:repeat(5,1fr)}}
